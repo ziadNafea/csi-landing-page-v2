@@ -6,4 +6,5 @@ out=dist
 mkdir -p "$out"
 cp "$src/CSI-v6.html" "$src/CSI-v6-en.html" "$out/"
 cp "$src/CSI-v6.html" "$out/index.html"
+node "$src/v2/page.mjs" "$out"
 exec figma make deploy --build-dir "$out"
