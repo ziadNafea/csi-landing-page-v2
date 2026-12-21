@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+# This static site is already built; stage its original files for hosting.
+src=csi-landing-page-main
+out=dist
+mkdir -p "$out"
+cp "$src/CSI-v6.html" "$src/CSI-v6-en.html" "$out/"
+cp "$src/CSI-v6.html" "$out/index.html"
+exec figma make deploy-preview --build-dir "$out"

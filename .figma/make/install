@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+# The imported HTML already contains its assets and runtime dependencies.
+exit 0
